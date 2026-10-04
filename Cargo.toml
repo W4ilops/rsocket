@@ -1,0 +1,17 @@
+[package]
+name = "rsocket"
+version = "0.1.0"
+edition = "2024"
+description = "Multi-client TCP chat relay: server and interactive client"
+publish = false
+
+[[bin]]
+name = "rsocket-server"
+path = "src/bin/server.rs"
+
+[[bin]]
+name = "rsocket-client"
+path = "src/bin/client.rs"
+
+[lints.rust]
+unsafe_code = "forbid"
